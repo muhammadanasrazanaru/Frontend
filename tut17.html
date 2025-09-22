@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo selectors more  desisgning</title>
+    <style>
+.contanior{
+    border: 3px solid rgb(184, 188, 191);
+    background-color: antiquewhite;
+    margin:33px auto;
+    padding: 40px;
+    width: 500px;
+}
+.btn{
+    border: 2px solid black;
+    border: none;
+    padding: 6px;
+    cursor: pointer;
+    background-color: chocolate;
+    border-radius: 4px;
+    font-size: 13px;
+    
+}
+a:visited{background-color: rgb(141, 234, 11);
+
+} 
+a:active{
+    background-color: aquamarine;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    color: rgb(5, 236, 236);
+    background-color: rgb(220, 182, 124);
+}
+.btn:hover{ color: cadetblue;
+    background-color: beige;
+
+}
+.btn:active{
+    background-color: chartreuse;
+}
+.btn:visited{
+    background-color: cyan;
+}
+    </style>
+</head>
+<body>
+    <div class="contanior" id="cont1">
+        <h3>This is my heading</h3>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nobis odit sequi earum, vero optio distinctio, aliquid saepe mollitia quia at aliquam rerum atque eveniet deserunt veniam quae iusto ex. Doloribus repellat ullam quibusdam cumque.</p>
+        <a href="http://tiktok.com" class="btn">READ MORE</a>
+        <button class="btn">CONTACT US</button>
+    </div>
+</body>
+</html>
